@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/1hwwf82i04f8i.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"game","t":"d","k":"peak","s":[]},"h":65632,"c":"$Q2"}]]
-0:{"b":"NwkVohJOVv6y5JwEliJ8A","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Q5qgo8fVEnNzNHnXe7Uvq","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
