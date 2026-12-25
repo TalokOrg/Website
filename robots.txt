@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talok.site/sitemap.xml
